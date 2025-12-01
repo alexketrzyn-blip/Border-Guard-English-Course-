@@ -31,10 +31,7 @@ I conducted these courses for **Border Guard officers**, preparing them for part
   - Goals: career advancement, participation in Frontex missions, fluent English communication.  
   - Challenges: lack of fluency, limited time, fear of mistakes.  
   - Motivation: ambition, professional development, desire to be seen as competent and professional.  
-
-- **Empathy Map – Daniel**  
-  - Captures his thoughts, feelings, fears, and motivations.  
-  - Highlights the need for tailored language training adapted to shift work and limited study time.  
+  
 
 ---
 
